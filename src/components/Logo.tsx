@@ -23,7 +23,7 @@ export function Logo({
           <span className="text-[13px] font-semibold tracking-[0.18em] uppercase">
             KZ Insurance
           </span>
-          <span className="mt-1 text-[9px] font-medium uppercase tracking-[0.22em] text-muted-foreground">
+          <span className="mt-1 text-[9px] font-medium uppercase tracking-[0.22em] opacity-60">
             Brokerage
           </span>
         </div>
