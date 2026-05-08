@@ -84,6 +84,9 @@ function Index() {
         </div>
       </section>
 
+      {/* Strategic Risk Diagnostic */}
+      <RiskDiagnostic />
+
       {/* Services */}
       <section id="services" className="border-t border-border bg-card">
         <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-32">
