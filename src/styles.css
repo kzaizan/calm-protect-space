@@ -37,9 +37,9 @@
 :root {
   --radius: 0.5rem;
 
-  /* Brand palette */
-  --graphite: oklch(0.22 0.01 260);          /* Deep Graphite #2A2D31 */
-  --emerald-brand: oklch(0.45 0.10 165);     /* Emerald Green */
+  /* Brand palette — sampled from KZ logo */
+  --graphite: oklch(0.27 0.005 260);         /* Graphite K — #2A2D31 */
+  --emerald-brand: oklch(0.40 0.075 162);    /* Emerald Z — #165A43 */
   --bone: oklch(0.97 0.008 90);              /* Bone White */
 
   --background: var(--bone);
