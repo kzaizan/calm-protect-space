@@ -3,6 +3,7 @@ import { ArrowRight, HeartPulse, ShieldCheck, Building2, ArrowUpRight } from "lu
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { useI18n } from "@/lib/i18n";
+import { RiskDiagnostic } from "@/components/RiskDiagnostic";
 
 export const Route = createFileRoute("/")({
   component: Index,
