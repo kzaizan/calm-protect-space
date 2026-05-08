@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, HeartPulse, ShieldCheck, Building2, ArrowUpRight } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { useI18n } from "@/lib/i18n";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -17,34 +18,12 @@ export const Route = createFileRoute("/")({
   }),
 });
 
-const services = [
-  {
-    icon: HeartPulse,
-    eyebrow: "01 — Health",
-    title: "Major Medical Expenses",
-    description:
-      "Comprehensive medical coverage for individuals and families, structured around private hospital networks and international care options.",
-    points: ["Individual & family plans", "Private hospital networks", "International coverage"],
-  },
-  {
-    icon: ShieldCheck,
-    eyebrow: "02 — Wealth",
-    title: "Life & Savings",
-    description:
-      "Wealth shielding instruments combining life protection with long-term capital accumulation, succession planning and tax efficiency.",
-    points: ["Whole & term life", "Capital accumulation", "Succession planning"],
-  },
-  {
-    icon: Building2,
-    eyebrow: "03 — Corporate",
-    title: "Corporate Benefits",
-    description:
-      "Group life and medical programs designed to attract and retain talent, with administration tailored to your organization's structure.",
-    points: ["Group life", "Group medical", "Executive plans"],
-  },
-];
+const serviceIcons = [HeartPulse, ShieldCheck, Building2];
 
 function Index() {
+  const { t } = useI18n();
+  const services = t.services.items.map((s, i) => ({ ...s, icon: serviceIcons[i] }));
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Header />
@@ -63,43 +42,41 @@ function Index() {
             <div className="lg:col-span-8">
               <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs uppercase tracking-widest text-muted-foreground">
                 <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-                Independent Multi-Brand Advisory
+                {t.hero.badge}
               </div>
               <h1 className="mt-8 text-5xl font-semibold leading-[1.05] tracking-tight md:text-6xl lg:text-7xl">
-                Strategic Wealth
+                {t.hero.title1}
                 <br />
-                Protection,
-                <span className="text-primary"> engineered</span>
+                {t.hero.title2}
+                <span className="text-primary">{t.hero.titleHighlight}</span>
                 <br />
-                with discretion.
+                {t.hero.title3}
               </h1>
               <p className="mt-8 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-                We curate insurance and savings instruments from leading carriers
-                into a single, coherent strategy — built to preserve capital,
-                protect families, and underwrite your long-term ambitions.
+                {t.hero.subtitle}
               </p>
               <div className="mt-10 flex flex-wrap items-center gap-4">
                 <Link
                   to="/risk-diagnostic"
                   className="group inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-medium text-primary-foreground transition-all hover:translate-y-[-1px] hover:shadow-lg"
                 >
-                  Start Risk Diagnostic
+                  {t.hero.primaryCta}
                   <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />
                 </Link>
                 <Link
                   to="/services"
                   className="inline-flex items-center gap-2 rounded-full border border-border px-7 py-3.5 text-sm font-medium text-foreground transition-colors hover:bg-muted"
                 >
-                  Explore Services
+                  {t.hero.secondaryCta}
                 </Link>
               </div>
             </div>
 
             <aside className="lg:col-span-4">
               <div className="flex h-full flex-col justify-end gap-8 border-l border-border pl-8">
-                <Stat value="14+" label="Carrier partnerships across health, life and corporate lines" />
-                <Stat value="A−" label="Average financial strength of partner carriers" />
-                <Stat value="100%" label="Independent advisory — no exclusivity, no captives" />
+                <Stat value={t.hero.stat1Value} label={t.hero.stat1Label} />
+                <Stat value={t.hero.stat2Value} label={t.hero.stat2Label} />
+                <Stat value={t.hero.stat3Value} label={t.hero.stat3Label} />
               </div>
             </aside>
           </div>
@@ -112,15 +89,14 @@ function Index() {
           <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
             <div className="max-w-2xl">
               <span className="text-xs font-semibold uppercase tracking-widest text-primary">
-                Practice Areas
+                {t.services.eyebrow}
               </span>
               <h2 className="mt-4 text-4xl font-semibold tracking-tight md:text-5xl">
-                Three disciplines.<br />One strategy.
+                {t.services.title1}<br />{t.services.title2}
               </h2>
             </div>
             <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
-              Every mandate begins with a structured diagnostic. Coverage is
-              proposed only after we understand the balance sheet behind it.
+              {t.services.intro}
             </p>
           </div>
 
@@ -157,7 +133,7 @@ function Index() {
                   to="/services"
                   className="mt-10 inline-flex items-center gap-1.5 text-sm font-medium text-foreground transition-colors group-hover:text-primary"
                 >
-                  Learn more
+                  {t.services.learnMore}
                   <ArrowUpRight size={15} />
                 </Link>
               </article>
@@ -171,31 +147,25 @@ function Index() {
         <div className="mx-auto grid max-w-7xl gap-16 px-6 py-24 lg:grid-cols-2 lg:px-10">
           <div>
             <span className="text-xs font-semibold uppercase tracking-widest text-primary">
-              The Approach
+              {t.approach.eyebrow}
             </span>
             <h2 className="mt-4 text-4xl font-semibold tracking-tight md:text-5xl">
-              Advisory before product.
+              {t.approach.title}
             </h2>
             <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground">
-              We are not tied to any single carrier. Our role is to model your
-              exposure, benchmark the market, and structure coverage that aligns
-              with your wealth strategy — not the commission grid.
+              {t.approach.body}
             </p>
             <Link
               to="/risk-diagnostic"
               className="mt-10 inline-flex items-center gap-2 rounded-full bg-foreground px-7 py-3.5 text-sm font-medium text-background transition-opacity hover:opacity-90"
             >
-              Begin a confidential diagnostic
+              {t.approach.cta}
               <ArrowRight size={16} />
             </Link>
           </div>
 
           <ol className="space-y-8">
-            {[
-              ["Diagnostic", "Structured interview to map exposure across health, life, and enterprise."],
-              ["Architecture", "Multi-carrier proposal benchmarked on coverage, pricing and solvency."],
-              ["Stewardship", "Annual reviews, claims advocacy, and renegotiation as your situation evolves."],
-            ].map(([title, body], i) => (
+            {t.approach.steps.map(([title, body], i) => (
               <li key={title} className="grid grid-cols-[auto_1fr] gap-6 border-t border-border pt-8">
                 <span className="font-mono text-xs text-muted-foreground">0{i + 1}</span>
                 <div>
@@ -212,13 +182,13 @@ function Index() {
       <section className="border-t border-border bg-foreground text-background">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-6 py-20 lg:flex-row lg:items-center lg:px-10">
           <h2 className="max-w-2xl text-3xl font-semibold tracking-tight md:text-4xl">
-            Find out where your protection strategy stands today.
+            {t.ctaBand.title}
           </h2>
           <Link
             to="/risk-diagnostic"
             className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
           >
-            Start Risk Diagnostic
+            {t.ctaBand.cta}
             <ArrowRight size={16} />
           </Link>
         </div>
