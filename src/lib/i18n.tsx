@@ -333,12 +333,12 @@ function detectLang(): Lang {
   if (typeof window === "undefined") return "en";
   const stored = window.localStorage.getItem(STORAGE_KEY) as Lang | null;
   if (stored === "en" || stored === "es") return stored;
-  const nav = window.navigator.language || "en";
-  return nav.toLowerCase().startsWith("es") ? "es" : "en";
+  const nav = (window.navigator.language || "es").toLowerCase();
+  return nav.startsWith("en") ? "en" : "es";
 }
 
 export function I18nProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>("en");
+  const [lang, setLangState] = useState<Lang>("es");
 
   useEffect(() => {
     const detected = detectLang();
