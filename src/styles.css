@@ -37,10 +37,10 @@
 :root {
   --radius: 0.5rem;
 
-  /* Brand palette — sampled from KZ logo */
-  --graphite: oklch(0.27 0.005 260);         /* Graphite K — #2A2D31 */
-  --emerald-brand: oklch(0.40 0.075 162);    /* Emerald Z — #165A43 */
-  --bone: oklch(0.97 0.008 90);              /* Bone White */
+  /* Brand palette — Karim Zaizan */
+  --graphite: oklch(0.20 0.16 268);          /* Navy #000080 (used as foreground) */
+  --emerald-brand: oklch(0.20 0.16 268);     /* Navy accent */
+  --bone: oklch(1 0 0);                      /* Pure white */
 
   --background: var(--bone);
   --foreground: var(--graphite);
