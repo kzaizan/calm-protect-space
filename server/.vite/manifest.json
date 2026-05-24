@@ -1,0 +1,141 @@
+{
+  "%23tanstack-start-plugin-adapters": {
+    "file": "assets/__23tanstack-start-plugin-adapters-Cwee5PKy.js",
+    "name": "__23tanstack-start-plugin-adapters",
+    "src": "%23tanstack-start-plugin-adapters",
+    "isDynamicEntry": true
+  },
+  "/home/runner/work/calm-protect-space/calm-protect-space/src/styles.css": {
+    "file": "assets/styles-BRFQxviY.css",
+    "src": "/home/runner/work/calm-protect-space/calm-protect-space/src/styles.css"
+  },
+  "_Footer-DAkQOq27.js": {
+    "file": "assets/Footer-DAkQOq27.js",
+    "name": "Footer",
+    "imports": [
+      "_server-CGB_TIdw.js",
+      "_router-BkHXsxkP.js"
+    ],
+    "assets": [
+      "assets/kz-mark-IiuRf0D0.png"
+    ]
+  },
+  "_RiskDiagnostic-BUzZovss.js": {
+    "file": "assets/RiskDiagnostic-BUzZovss.js",
+    "name": "RiskDiagnostic",
+    "imports": [
+      "_server-CGB_TIdw.js",
+      "_router-BkHXsxkP.js",
+      "_Footer-DAkQOq27.js"
+    ]
+  },
+  "_router-BkHXsxkP.js": {
+    "file": "assets/router-BkHXsxkP.js",
+    "name": "router",
+    "isDynamicEntry": true,
+    "imports": [
+      "_server-CGB_TIdw.js"
+    ],
+    "dynamicImports": [
+      "src/routes/services.tsx?tsr-split=component",
+      "src/routes/risk-diagnostic.tsx?tsr-split=component",
+      "src/routes/corporate.tsx?tsr-split=component",
+      "src/routes/index.tsx?tsr-split=component"
+    ],
+    "assets": [
+      "assets/styles-BRFQxviY.css"
+    ]
+  },
+  "_server-CGB_TIdw.js": {
+    "file": "assets/server-CGB_TIdw.js",
+    "name": "server",
+    "isDynamicEntry": true,
+    "dynamicImports": [
+      "tanstack-start-manifest:v",
+      "_router-BkHXsxkP.js",
+      "src/start.ts",
+      "%23tanstack-start-plugin-adapters"
+    ]
+  },
+  "_worker-entry-BPlXbfV5.js": {
+    "file": "assets/worker-entry-BPlXbfV5.js",
+    "name": "worker-entry",
+    "dynamicImports": [
+      "_server-CGB_TIdw.js"
+    ]
+  },
+  "src/assets/kz-mark.png": {
+    "file": "assets/kz-mark-IiuRf0D0.png",
+    "src": "src/assets/kz-mark.png"
+  },
+  "src/routes/corporate.tsx?tsr-split=component": {
+    "file": "assets/corporate-D0gbBrLd.js",
+    "name": "corporate",
+    "src": "src/routes/corporate.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_server-CGB_TIdw.js",
+      "_Footer-DAkQOq27.js",
+      "_router-BkHXsxkP.js"
+    ]
+  },
+  "src/routes/index.tsx?tsr-split=component": {
+    "file": "assets/index-Ca5qlSUY.js",
+    "name": "index",
+    "src": "src/routes/index.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_server-CGB_TIdw.js",
+      "_router-BkHXsxkP.js",
+      "_Footer-DAkQOq27.js",
+      "_RiskDiagnostic-BUzZovss.js"
+    ]
+  },
+  "src/routes/risk-diagnostic.tsx?tsr-split=component": {
+    "file": "assets/risk-diagnostic-OLPttgOQ.js",
+    "name": "risk-diagnostic",
+    "src": "src/routes/risk-diagnostic.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_server-CGB_TIdw.js",
+      "_Footer-DAkQOq27.js",
+      "_RiskDiagnostic-BUzZovss.js",
+      "_router-BkHXsxkP.js"
+    ]
+  },
+  "src/routes/services.tsx?tsr-split=component": {
+    "file": "assets/services-B6bMxJ3c.js",
+    "name": "services",
+    "src": "src/routes/services.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_server-CGB_TIdw.js",
+      "_Footer-DAkQOq27.js",
+      "_router-BkHXsxkP.js"
+    ]
+  },
+  "src/start.ts": {
+    "file": "assets/start-BlQWjKT9.js",
+    "name": "start",
+    "src": "src/start.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-BPlXbfV5.js"
+    ]
+  },
+  "tanstack-start-manifest:v": {
+    "file": "assets/_tanstack-start-manifest_v--T3zxCkl.js",
+    "name": "_tanstack-start-manifest_v",
+    "src": "tanstack-start-manifest:v",
+    "isDynamicEntry": true
+  },
+  "virtual:cloudflare/worker-entry": {
+    "file": "index.js",
+    "name": "index",
+    "src": "virtual:cloudflare/worker-entry",
+    "isEntry": true,
+    "imports": [
+      "_worker-entry-BPlXbfV5.js"
+    ]
+  }
+}

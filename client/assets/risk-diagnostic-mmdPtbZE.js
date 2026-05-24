@@ -1,0 +1,1 @@
+import{j as s}from"./index-C0d0HTYS.js";import{H as o,F as r}from"./Footer-Dzh2aCiJ.js";import{R as i}from"./RiskDiagnostic-1wB5tEIQ.js";function t(){return s.jsxs("div",{className:"min-h-screen bg-background",children:[s.jsx(o,{}),s.jsx(i,{}),s.jsx(r,{})]})}export{t as component};
